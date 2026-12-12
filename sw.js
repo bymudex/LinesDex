@@ -1,5 +1,5 @@
 // LinesDex service worker: offline + fast open (cache first, refresh in background).
-var CACHE = 'linesdex-v2';
+var CACHE = 'linesdex-v3';
 var ASSETS = [
   './',
   './index.html',
